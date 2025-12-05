@@ -157,8 +157,8 @@ def add_predictions(input_data):
     else:
         st.error("🔴 Malignant (Cancer Detected)")
 
-    st.write("Probability of being malignant:", model.predict_proba(input_array_scaled)[0][1])
-    st.write("Probability of being benign:", model.predict_proba(input_array_scaled)[0][0])
+    st.write("🔴 Probability of being malignant:", model.predict_proba(input_array_scaled)[0][1])
+    st.write("🟢 Probability of being benign:", model.predict_proba(input_array_scaled)[0][0])
 
 
 def main():
